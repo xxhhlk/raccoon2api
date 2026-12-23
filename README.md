@@ -146,4 +146,4 @@ def refresh(auth_origin, refresh_token):
 
 ## License
 
-MIT
+MITNC-1.0 — see [LICENSE](LICENSE).
