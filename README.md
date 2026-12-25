@@ -1,5 +1,9 @@
 # raccoon2api
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 商汤小浣熊（`xiaohuanxiong.com`）桌面客户端 API 的**接口结构参考**，供构建兼容客户端 / 网关使用。
 
 > 本仓库只收录**接口结构与端点清单**：端点、鉴权形状、请求/响应结构。
